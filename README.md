@@ -4,9 +4,6 @@
 
 # 🖥️ Assembly Learning Journey
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 **x86-64 Assembly dilini sıfırdan öğrenmek için yapılandırılmış, pratik bir yolculuk.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
